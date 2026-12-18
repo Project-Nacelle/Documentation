@@ -1,0 +1,635 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "/home/runner/work/Project-NACELLE/Project-NACELLE",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.DoorHandleArea.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.DoorHandleArea.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DoorHandleArea",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.DragDoor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.DragDoor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DragDoor",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.FpsDisplay.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.FpsDisplay.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "FpsDisplay",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.GlobalScript.GamePauseEventHandler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.GlobalScript.GamePauseEventHandler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "GlobalScript.GamePauseEventHandler",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.GlobalScript.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.GlobalScript.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "GlobalScript",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.HingeDoor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.HingeDoor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "HingeDoor",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InteractableBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InteractableBase.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InteractableBase",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InteractableHandle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InteractableHandle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InteractableHandle",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InteractableInventoryItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InteractableInventoryItem.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InteractableInventoryItem",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InteractableWpbHandle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InteractableWpbHandle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InteractableWpbHandle",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InteractableWpbMinigame.PuzzleCompletedEventHandler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InteractableWpbMinigame.PuzzleCompletedEventHandler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InteractableWpbMinigame.PuzzleCompletedEventHandler",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InteractableWpbMinigame.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InteractableWpbMinigame.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InteractableWpbMinigame",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.Interactor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.Interactor.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Interactor",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.Inventory.OpenInventoryEventHandler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.Inventory.OpenInventoryEventHandler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Inventory.OpenInventoryEventHandler",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.Inventory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.Inventory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Inventory",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InventoryCell.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InventoryCell.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InventoryCell",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InventoryGrid.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InventoryGrid.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InventoryGrid",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InventoryItem.ItemRehomedEventHandler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InventoryItem.ItemRehomedEventHandler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InventoryItem.ItemRehomedEventHandler",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.InventoryItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.InventoryItem.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InventoryItem",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.ItemResource.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.ItemResource.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ItemResource",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.Player.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.Player.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Player",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.PlayerHeadCamera.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.PlayerHeadCamera.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PlayerHeadCamera",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.StateManager.STATE.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.StateManager.STATE.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StateManager.STATE",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.StateManager.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.StateManager.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "StateManager",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.TestBox.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.TestBox.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "TestBox",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.TestDrawer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.TestDrawer.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "TestDrawer",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.TestInspectObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.TestInspectObject.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "TestInspectObject",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.UserInterface.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.UserInterface.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "UserInterface",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/GlobalNamespace.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/GlobalNamespace.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.minigames.wires.TestWire.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.minigames.wires.TestWire.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.minigames.wires.TestWire",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.minigames.wires.WPBWire.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.minigames.wires.WPBWire.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.minigames.wires.WPBWire",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.minigames.wires.WireHolder.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.minigames.wires.WireHolder.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.minigames.wires.WireHolder",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.minigames.wires.WirePuzzleBox.PuzzleCompletedEventHandler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.minigames.wires.WirePuzzleBox.PuzzleCompletedEventHandler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.minigames.wires.WirePuzzleBox.PuzzleCompletedEventHandler",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.minigames.wires.WirePuzzleBox.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.minigames.wires.WirePuzzleBox.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.minigames.wires.WirePuzzleBox",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.minigames.wires.WireUtils.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.minigames.wires.WireUtils.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.minigames.wires.WireUtils",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.minigames.wires.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.minigames.wires.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.minigames.wires",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.utils.FreeFly.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.utils.FreeFly.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.utils.FreeFly",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.utils.VectorExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.utils.VectorExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.utils.VectorExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Project_NACELLE.utils.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Project_NACELLE.utils.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Project_NACELLE.utils",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
